@@ -7,10 +7,10 @@
     "test": "vitest run"
   },
   "devDependencies": {
-    "@vitest/browser": "^3",
-    "@webcontainer/test": "latest",
+    "@vitest/browser-playwright": "^4",
+    "@webcontainer/test": "https://pkg.pr.new/@webcontainer/test@20",
     "playwright": "^1.52.0",
     "strip-ansi": "^7.1.0",
-    "vitest": "^3"
+    "vitest": "^4"
   }
 }
